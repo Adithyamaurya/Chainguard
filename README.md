@@ -19,7 +19,6 @@ A production-ready Streamlit application for detecting fraudulent cryptocurrency
 \`\`\`bash
 pip install -r requirements.txt
 \`\`\`
-
 ### 2. Add Model Files
 
 Place your trained model files in the app directory:
